@@ -46,7 +46,8 @@ const tickets: Ticket[] = [
   {
     id: "TCK-1003",
     title: "Solicitação de acesso ao sistema financeiro",
-    description: "Novo colaborador precisa de acesso de leitura ao módulo financeiro.",
+    description:
+      "Novo colaborador precisa de acesso de leitura ao módulo financeiro.",
     status: "resolved",
     priority: "low",
     requester: "Usuário Exemplo C",
@@ -58,7 +59,8 @@ const tickets: Ticket[] = [
   {
     id: "TCK-1004",
     title: "Impressora do 3º andar não responde",
-    description: "A impressora compartilhada aparece offline para todos os usuários.",
+    description:
+      "A impressora compartilhada aparece offline para todos os usuários.",
     status: "closed",
     priority: "low",
     requester: "Usuário Exemplo D",
